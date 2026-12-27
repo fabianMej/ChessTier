@@ -2,8 +2,8 @@
   "name": "Chess Tier",
   "short_name": "Chess Tier",
   "manifest_version": 3,
-  "version": "1.2",
-  "description": "Replaces your chess.com rating with a Chess Tier",
+  "version": "1.3",
+  "description": "Replaces your chess.com or Lichess rating with a Chess Tier",
   "author": "Tristrum Tuttle",
   "icons": {
     "16": "/img/chesstier16.png",
@@ -15,6 +15,11 @@
       "matches": ["https://www.chess.com/*"],
       "all_frames": true,
       "js": ["main_script.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://lichess.org/*"],
+      "js": ["lichess.js"],
       "run_at": "document_idle"
     }
   ],

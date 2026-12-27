@@ -1,4 +1,4 @@
-## Chess Tier: Replace your chess.com rating with a Tier!
+## Chess Tier: Replace your chess.com or Lichess rating with a Tier!
 
 ## How it works
 Chess Tier replaces the rating of yourself and your chess.com opponents with the equivalent rank using a tiered ranking system.
@@ -21,7 +21,10 @@ You can also turn on the "use USCF ratings?" toggle to get a tier that is based 
 
 For this option, I did my best to translate chess.com Elos into USCF Elos using <a href="https://chessgoals.com/rating-comparison/"> this comparison study from chessgoals.com.</a> I used <a href="https://www.chess.com/forum/view/general/a-few-statistics-from-the-uscf-database">2014 USCF rating distribution data</a> to determine the proper tiers. Note: changed settings will not take effect until you reload the page.
 
-## Full Elo -> Tier Rating conversion table
+## Lichess
+Chess Tier also works on lichess.org: during and after games, on Lichess TV, on the mini boards and in the profile sidebar. Lichess ratings run higher than chess.com ratings, so they use their own cutoffs (see `LIMITS` in `lichess.js`), taken from the <a href="https://lichess.org/stat/rating/distribution/blitz">Lichess rating distribution</a> to match the tier percentages above. Variants keep their normal rating, and the USCF toggle only applies to chess.com.
+
+## Full Elo -> Tier Rating conversion table (chess.com)
 <table>
   <tr>
     <th>Tier</th>
